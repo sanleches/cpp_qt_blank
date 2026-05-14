@@ -1,0 +1,10 @@
+{
+  "id": "balanced",
+  "displayName": "Balanced",
+  "description": "Generic balanced profile for normal device operation.",
+  "parameters": {
+    "mode": "balanced",
+    "pollIntervalMs": 1000,
+    "enableTelemetry": true
+  }
+}

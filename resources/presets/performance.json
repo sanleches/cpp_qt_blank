@@ -1,0 +1,10 @@
+{
+  "id": "performance",
+  "displayName": "Performance",
+  "description": "Generic high-performance profile with faster polling.",
+  "parameters": {
+    "mode": "performance",
+    "pollIntervalMs": 250,
+    "enableTelemetry": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Device Manager Profile",
+  "type": "object",
+  "required": ["id", "displayName", "parameters"],
+  "properties": {
+    "id": { "type": "string" },
+    "displayName": { "type": "string" },
+    "description": { "type": "string" },
+    "parameters": { "type": "object" }
+  }
+}

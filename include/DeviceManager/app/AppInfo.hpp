@@ -2,10 +2,10 @@
 
 #include <QString>
 
-namespace MyProject {
+namespace DeviceManager {
 
 QString applicationName();
 QString applicationVersion();
-QString welcomeMessage();
+QString applicationDescription();
 
-} // namespace MyProject
+} // namespace DeviceManager

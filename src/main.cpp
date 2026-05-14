@@ -1,14 +1,16 @@
-#include <QtWidgets/QApplication>
+#include <DeviceManager/ApplicationController.hpp>
+#include <DeviceManager/app/AppInfo.hpp>
 
-#include <MyProject/ApplicationController.hpp>
-#include <MyProject/public.hpp>
+#include <QApplication>
 
 int main(int argc, char *argv[]) {
-    QApplication app(argc, argv);
-    QApplication::setApplicationName(MyProject::applicationName());
-    QApplication::setApplicationVersion(MyProject::applicationVersion());
+    Q_INIT_RESOURCE(resources);
 
-    MyProject::ApplicationController controller;
+    QApplication app(argc, argv);
+    QApplication::setApplicationName(DeviceManager::applicationName());
+    QApplication::setApplicationVersion(DeviceManager::applicationVersion());
+
+    DeviceManager::ApplicationController controller;
     controller.showMainWindow();
 
     return app.exec();

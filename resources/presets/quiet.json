@@ -1,0 +1,10 @@
+{
+  "id": "quiet",
+  "displayName": "Quiet",
+  "description": "Generic low-activity profile for quieter/background operation.",
+  "parameters": {
+    "mode": "quiet",
+    "pollIntervalMs": 2500,
+    "enableTelemetry": false
+  }
+}

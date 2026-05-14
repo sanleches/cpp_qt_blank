@@ -5,7 +5,7 @@
             "type": "cppdbg",
             "request": "launch",
             "preLaunchTask": "Build",
-            "program": "${workspaceFolder}/build/QtStarterApp",
+            "program": "${workspaceFolder}/build/device-manager-client",
             "args": [],
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}/build",
@@ -26,11 +26,11 @@
             ]
         },
         {
-            "name": "(gdb) Test MyProjectTests",
+            "name": "(gdb) Test DeviceManagerTests",
             "type": "cppdbg",
             "request": "launch",
             "preLaunchTask": "Build",
-            "program": "${workspaceFolder}/build/MyProjectTests",
+            "program": "${workspaceFolder}/build/DeviceManagerTests",
             "args": [],
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}/build",

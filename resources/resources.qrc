@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>presets/balanced.json</file>
+        <file>presets/performance.json</file>
+        <file>presets/quiet.json</file>
+        <file>schemas/profile.schema.json</file>
+    </qresource>
+</RCC>

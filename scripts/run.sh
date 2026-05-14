@@ -8,4 +8,4 @@ if [ ! -f "$BUILD_DIR/CMakeCache.txt" ]; then
 fi
 
 "$(dirname "$0")/build.sh"
-"$BUILD_DIR/QtStarterApp"
+"$BUILD_DIR/device-manager-client"
